@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Contact | Strong Start Sports — Garden Grove, CA</title>
+<meta name="description" content="Get in touch with Strong Start Sports. Ask about programs, schedule a free trial, or inquire about private and adaptive training options.">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800;900&family=Inter:wght@300;400;500;600;700&family=Barlow:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+:root{
+  --navy:#0D1B2A;--navy2:#1A2E44;--slate:#4A5568;--muted:#8896A8;
+  --navy2:#1A2E44;--orange:#F5620F;--orange2:#FF7A35;--orange-lt:#FFF0E8;
+  --bg:#F8F9FB;--bg2:#FFFFFF;--card:#FFFFFF;--border:#E8ECF0;
+  --text:#0D1B2A;--body:#4A5568;
+  --yellow:#F59E0B;--purple:#7C3AED;--green:#059669;--blue:#0EA5E9;--red:#F5620F;
+  --r:12px;--R:18px;
+}
+body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--text);overflow-x:hidden;line-height:1.6}
+a{color:inherit;text-decoration:none}
+::-webkit-scrollbar{width:5px}::-webkit-scrollbar-track{background:var(--bg)}::-webkit-scrollbar-thumb{background:var(--orange);border-radius:3px}
+h1,h2,h3{font-family:'Barlow Condensed',sans-serif;font-weight:900;letter-spacing:.01em;line-height:1.1;text-transform:uppercase;padding-bottom:2px}
+h4,h5{font-family:'Inter',sans-serif;font-weight:700}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+.eyebrow{display:block;font-family:'Inter',sans-serif;font-weight:800;font-size:.75rem;letter-spacing:.2em;text-transform:uppercase;color:var(--blue);margin-bottom:10px}
+.gtext{background:linear-gradient(120deg,var(--orange),var(--yellow));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;display:inline-block;padding:.05em .02em .15em;line-height:1.15;color:var(--orange);-webkit-box-decoration-break:clone}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 28px;border-radius:50px;font-family:'Inter',sans-serif;font-weight:800;font-size:.93rem;border:none;cursor:pointer;text-decoration:none;white-space:nowrap;transition:transform .2s cubic-bezier(.34,1.56,.64,1),box-shadow .2s}
+.btn:hover{transform:translateY(-2px) scale(1.02)}.btn:active{transform:scale(.98)}
+.btn-red{background:linear-gradient(135deg,var(--orange),var(--orange2));color:#fff;box-shadow:0 4px 18px rgba(255,75,43,.4)}
+.btn-red:hover{box-shadow:0 8px 28px rgba(255,75,43,.55)}
+.btn-ghost{background:transparent;color:var(--navy);border:2px solid var(--navy);font-weight:600}
+.btn-ghost:hover{background:rgba(13,27,42,.07);border-color:var(--navy)}.btn-primary{background:var(--orange);color:#fff;box-shadow:0 4px 16px rgba(245,98,15,.28)}.btn-primary:hover{background:var(--orange2);box-shadow:0 8px 28px rgba(245,98,15,.38)}
+.nav{position:fixed;inset:0 0 auto;z-index:999;padding:15px 0;background:rgba(255,255,255,.97);backdrop-filter:blur(16px);box-shadow:0 2px 20px rgba(0,0,0,.4)}
+.ni{display:flex;align-items:center;justify-content:space-between}
+.logo{display:flex;align-items:center;gap:10px}
+.logo-ic{width:40px;height:40px;background:linear-gradient(135deg,var(--orange),var(--yellow));border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:1.3rem;flex-shrink:0}
+.logo-tx{font-family:'Barlow Condensed',sans-serif;font-size:1.2rem;color:var(--navy);line-height:1.2}
+.logo-tx span{color:var(--orange)}
+.logo-tx small{display:block;font-family:'Inter',sans-serif;font-weight:700;font-size:.48rem;letter-spacing:.16em;opacity:.6;text-transform:uppercase}footer .logo-tx{color:#fff}
+.nav-links{list-style:none;display:flex;align-items:center;gap:4px}
+.nav-links a{font-family:'Inter',sans-serif;font-weight:700;font-size:.9rem;color:var(--body);padding:8px 14px;border-radius:50px;transition:all .2s}
+.nav-links a:hover,.nav-links a.active{color:var(--navy);background:rgba(13,27,42,.06)}
+.nav-enroll{margin-left:10px}.nav-links a.waiver-link{color:var(--orange) !important;font-weight:800 !important;border:1.5px solid rgba(245,98,15,.3);border-radius:50px;padding:6px 14px}.nav-links a.waiver-link:hover{background:rgba(245,98,15,.1) !important;border-color:var(--orange)}
+.hbg{display:none;flex-direction:column;gap:5px;background:none;border:none;cursor:pointer;padding:8px}
+.hbg span{display:block;width:22px;height:2px;background:var(--navy);border-radius:2px}
+.mmenu{display:none;position:fixed;inset:0;background:rgba(255,255,255,.97);backdrop-filter:blur(20px);z-index:1000;flex-direction:column;align-items:center;justify-content:center;gap:24px}
+.mmenu.open{display:flex}
+.mmenu a{font-family:'Barlow Condensed',sans-serif;font-size:2rem;color:var(--navy)}
+.mmenu a:hover{color:var(--orange)}
+.mm-x{position:absolute;top:20px;right:20px;background:none;border:none;color:var(--navy);font-size:2rem;cursor:pointer}
+/* PAGE HERO */
+.phero{background:var(--bg);padding:140px 0 72px;position:relative;overflow:hidden}
+.phero-glow{position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse 80% 60% at 50% 0%,rgba(0,180,216,.1),transparent 70%)}
+.phero h1{font-size:clamp(2.4rem,6vw,4rem);margin-bottom:14px}
+.phero p{font-size:1.05rem;color:var(--body);max-width:580px;line-height:1.75}
+section{padding:80px 0}
+/* CONTACT LAYOUT */
+.contact-grid{display:grid;grid-template-columns:1fr 1.3fr;gap:52px;align-items:start;margin-top:52px}
+/* INFO CARDS */
+.info-card{background:var(--card);border-radius:var(--R);padding:28px;border:1px solid var(--border);display:flex;align-items:flex-start;gap:16px;transition:transform .3s;margin-bottom:16px}
+.info-card:hover{transform:translateY(-4px)}
+.info-card:last-child{margin-bottom:0}
+.ic-icon{width:48px;height:48px;border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:1.4rem;flex-shrink:0}
+.ic-r{background:rgba(255,75,43,.18)}.ic-b{background:rgba(0,180,216,.18)}.ic-g{background:rgba(6,214,160,.18)}.ic-y{background:rgba(255,214,0,.18)}.ic-p{background:rgba(123,47,190,.18)}
+.ic-ttl{font-family:'Inter',sans-serif;font-weight:800;font-size:.87rem;text-transform:uppercase;letter-spacing:.06em;color:var(--body);margin-bottom:4px}
+.ic-val{font-family:'Inter',sans-serif;font-weight:700;font-size:1rem;color:var(--navy);line-height:1.5}
+.ic-val a{color:var(--blue);transition:color .2s}
+.ic-val a:hover{color:var(--orange)}
+/* FORM */
+.fwrap{background:var(--card);border-radius:var(--R);padding:40px;border:1px solid var(--border)}
+.fwrap h3{font-family:'Barlow Condensed',sans-serif;font-size:1.6rem;margin-bottom:6px}
+.fwrap .sub{font-size:.9rem;color:var(--body);margin-bottom:28px}
+.fgrid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-bottom:18px}
+.field{display:flex;flex-direction:column;gap:7px}
+.field.s2{grid-column:1/-1}
+.field label{font-family:'Inter',sans-serif;font-weight:700;font-size:.82rem;color:var(--body);text-transform:uppercase;letter-spacing:.06em}
+.field input,.field select,.field textarea{background:#fff;border:1.5px solid var(--border);border-radius:10px;color:var(--navy);font-family:'Inter',sans-serif;font-size:.93rem;padding:11px 14px;transition:border .2s;outline:none}
+.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--orange)}
+.field select option{background:var(--bg);color:var(--navy)}
+.field textarea{height:100px;resize:vertical}
+.cons{display:flex;flex-direction:column;gap:10px;background:rgba(255,255,255,.03);border-radius:10px;padding:16px;border:1px solid var(--border)}
+.crow{display:flex;align-items:flex-start;gap:10px}
+.crow input[type=checkbox]{width:16px;height:16px;flex-shrink:0;margin-top:2px;accent-color:var(--orange)}
+.crow label{font-size:.8rem;color:var(--body);font-weight:400;text-transform:none;letter-spacing:0}
+.crow a{color:var(--blue);text-decoration:underline}
+/* FAQ */
+.faq-list{display:flex;flex-direction:column;gap:2px;margin-top:40px}
+.faq-item{background:var(--card);border-radius:var(--r);overflow:hidden;border:1px solid var(--border)}
+.faq-q{display:flex;align-items:center;justify-content:space-between;padding:20px 24px;cursor:pointer;font-family:'Inter',sans-serif;font-weight:700;font-size:.97rem;user-select:none;gap:12px}
+.faq-q:hover{background:var(--bg)}
+.faq-ic{font-size:1.2rem;flex-shrink:0;transition:transform .3s;color:var(--blue)}
+.faq-item.open .faq-ic{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 24px 20px;font-size:.9rem;color:var(--body);line-height:1.8}
+.faq-item.open .faq-a{display:block}
+/* CTA */
+.cta-sec{padding:72px 0}
+.cta-box{background:linear-gradient(135deg,rgba(255,75,43,.18),rgba(255,75,43,.04));border:1px solid rgba(255,75,43,.25);border-radius:var(--R);padding:60px 40px;text-align:center}
+.cta-box h2{font-size:clamp(2rem,5vw,3.2rem);margin-bottom:14px}
+.cta-box p{color:var(--body);max-width:480px;margin:0 auto 32px}
+.cta-btns{display:flex;justify-content:center;gap:14px;flex-wrap:wrap}
+footer{background:var(--navy);padding:60px 0 32px;border-top:1px solid rgba(255,255,255,.06)}
+.fgr{display:grid;grid-template-columns:1.8fr 1fr 1fr 1.2fr;gap:40px;margin-bottom:48px}
+.fbrand p{font-size:.86rem;color:rgba(255,255,255,.55);line-height:1.7;margin:16px 0 20px}
+.socials{display:flex;gap:10px}
+.soc{width:36px;height:36px;background:rgba(255,255,255,.07);border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:1rem;transition:background .2s}
+.soc:hover{background:rgba(255,75,43,.3)}
+.fcol h5{font-family:'Barlow Condensed',sans-serif;font-size:1rem;margin-bottom:14px;color:#fff}
+.fcol ul{list-style:none;display:flex;flex-direction:column;gap:8px}
+.fcol ul li a{font-size:.84rem;color:rgba(255,255,255,.55);transition:color .2s}
+.fcol ul li a:hover{color:var(--orange)}
+.fbot{display:flex;align-items:center;justify-content:space-between;padding-top:24px;border-top:1px solid rgba(255,255,255,.08);font-size:.78rem;color:rgba(255,255,255,.35)}
+.fleg{display:flex;gap:20px}
+.fleg a{color:rgba(255,255,255,.45)}.fleg a:hover{color:#fff}
+@media(max-width:900px){.contact-grid{grid-template-columns:1fr}.fgr{grid-template-columns:1fr 1fr;gap:28px}}
+@media(max-width:640px){.nav-links,.nav-enroll{display:none}.hbg{display:flex}.fgrid{grid-template-columns:1fr}.field.s2{grid-column:1}.fgr{grid-template-columns:1fr}.fbot{flex-direction:column;gap:12px;text-align:center}.cta-box{padding:36px 20px}.fwrap{padding:24px 18px}}
+</style>
+</head><body>
+<nav class="nav">
+  <div class="wrap">
+    <div class="ni">
+      <a href="../index.html" class="logo"><div class="logo-ic"><svg viewBox="0 0 24 24" style="width:18px;height:18px;fill:#fff"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg></div><div class="logo-tx">Strong<span>Start</span><small>SPORTS</small></div></a>
+      <ul class="nav-links">
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="programs.html">Programs</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="pricing.html">Pricing</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html"  class="active">Contact</a></li>
+        <li><a href="waiver.html" class="waiver-link">Sign Waiver</a></li>
+      </ul>
+      <a href="https://calendar.app.google/QVpxJFedSCdBUUVk6" target="_blank" rel="noopener" class="btn btn-primary nav-enroll">Free Trial</a>
+      <button class="hbg" onclick="document.getElementById('mm').classList.add('open')"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</nav>
+<div class="mmenu" id="mm">
+  <button class="mm-x" onclick="document.getElementById('mm').classList.remove('open')">✕</button>
+  <a href="../index.html">Home</a><a href="programs.html">Programs</a><a href="services.html">Services</a><a href="pricing.html">Pricing</a><a href="gallery.html">Gallery</a><a href="contact.html">Contact</a><a href="waiver.html" style="color:var(--orange)">Sign Waiver</a>
+</div>
+
+<div class="phero">
+  <div class="phero-glow"></div>
+  <div class="wrap">
+    <span class="eyebrow">Get In Touch</span>
+    <h1>We'd Love to <span class="gtext">Hear From You</span></h1>
+    <p>Questions about programs, pricing, or scheduling? Looking to inquire about private or adaptive training? Fill out the form or reach us directly — we respond within 24 hours.</p>
+  </div>
+</div>
+
+<!-- CONTACT SECTION -->
+<section>
+  <div class="wrap">
+    <div class="contact-grid">
+      <!-- LEFT: Info -->
+      <div>
+        <span class="eyebrow">Reach Us</span>
+        <h2 style="font-family:'Barlow Condensed',sans-serif;font-size:1.9rem;margin-bottom:28px">Contact Information</h2>
+
+        <div class="info-card">
+          <div class="ic-icon ic-r">📍</div>
+          <div><div class="ic-ttl">Primary Location</div><div class="ic-val">Garden Grove Park<br>Garden Grove, CA</div></div>
+        </div>
+        <div class="info-card">
+          <div class="ic-icon ic-b">📞</div>
+          <div><div class="ic-ttl">Phone</div><div class="ic-val"><a href="tel:+117145994253">(714) 599-4253</a></div></div>
+        </div>
+        <div class="info-card">
+          <div class="ic-icon ic-g">✉️</div>
+          <div><div class="ic-ttl">Email</div><div class="ic-val"><a href="mailto:strongstartsports@gmail.com">strongstartsports@gmail.com</a></div></div>
+        </div>
+        <div class="info-card">
+          <div class="ic-icon ic-y">🕐</div>
+          <div><div class="ic-ttl">Class Hours</div><div class="ic-val">Monday – Friday<br>3:00 PM – 5:00 PM</div></div>
+        </div>
+        <div class="info-card">
+          <div class="ic-icon ic-p">💜</div>
+          <div><div class="ic-ttl">Adaptive &amp; Private Training</div><div class="ic-val">Available upon request.<br><a href="mailto:strongstartsports@gmail.com">Email us to discuss options</a></div></div>
+        </div>
+
+        <div style="background:var(--card);border-radius:var(--R);padding:24px;border:1px solid rgba(0,180,216,.25);margin-top:20px">
+          <h4 style="font-family:'Barlow Condensed',sans-serif;font-size:1.2rem;color:var(--blue);margin-bottom:8px">🌧️ Rain Policy Reminder</h4>
+          <p style="font-size:.87rem;color:var(--body);line-height:1.7">If class is cancelled due to rain or unsafe weather, that session does not count toward your package. We'll notify you by SMS as early as possible.</p>
+        </div>
+      </div>
+
+      <!-- RIGHT: Form -->
+      <div class="fwrap">
+        <h3>Send Us a Message</h3>
+        <p class="sub">We'll get back to you within 24 hours.</p>
+        <form id="contactForm" name="contact-inquiry" method="POST" data-netlify="true" action="thank-you.html">
+          <input type="hidden" name="form-name" value="contact-inquiry">
+          <div class="fgrid">
+            <div class="field"><label>Your Name *</label><input type="text" name="name" placeholder="Full name" required></div>
+            <div class="field"><label>Phone Number *</label><input type="tel" name="phone" placeholder="(714) 000-0000" required></div>
+            <div class="field s2"><label>Email Address *</label><input type="email" name="email" placeholder="you@email.com" required></div>
+            <div class="field"><label>Child's Age</label>
+              <select name="age">
+                <option value="" disabled selected>Select age (optional)</option>
+                <option>4</option><option>5</option><option>6</option><option>7</option>
+                <option>8</option><option>9</option><option>10</option><option>11</option><option>12</option>
+              </select>
+            </div>
+            <div class="field"><label>Topic *</label>
+              <select name="topic" required>
+                <option value="" disabled selected>What's this about?</option>
+                <option>Book a Free Trial</option>
+                <option>Program Information</option>
+                <option>Private Training Inquiry</option>
+                <option>Adaptive Training Inquiry</option>
+                <option>Small Group Training</option>
+                <option>Custom Location Request</option>
+                <option>Pricing Questions</option>
+                <option>Other</option>
+              </select>
+            </div>
+            <div class="field s2"><label>Your Message *</label><textarea name="message" placeholder="Tell us what you'd like to know or ask…" required></textarea></div>
+            <div class="field s2">
+              <label>Communication Consent *</label>
+              <div class="cons">
+                <div class="crow">
+                  <input type="checkbox" id="smsOk" name="sms-consent" required>
+                  <label for="smsOk">I consent to receive SMS messages from Strong Start Sports about my inquiry, enrollment, and class updates. Message &amp; data rates may apply. Reply STOP to opt out. <a href="privacy.html">Privacy Policy</a>.</label>
+                </div>
+                <div class="crow">
+                  <input type="checkbox" id="termsOk" name="terms-consent" required>
+                  <label for="termsOk">I agree to the <a href="terms.html">Terms &amp; Conditions</a> of Strong Start Sports.</label>
+                </div>
+              </div>
+            </div>
+          </div>
+          <button type="submit" class="btn btn-red" style="width:100%;justify-content:center;padding:16px;font-size:1rem">📨 Send Message</button>
+          <p style="text-align:center;font-size:.73rem;color:var(--muted);margin-top:10px">We respond within 24 hours. 🔒 Your info is private and secure.</p>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section style="background:var(--bg)">
+  <div class="wrap">
+    <div style="text-align:center;margin-bottom:0">
+      <span class="eyebrow">FAQ</span>
+      <h2 style="font-family:'Barlow Condensed',sans-serif;font-size:clamp(1.9rem,4vw,2.7rem);margin-bottom:12px;line-height:1.2;padding-bottom:4px">Quick <span class="gtext" style="display:inline-block;padding-bottom:4px">Answers</span></h2>
+      <p style="color:var(--body);font-size:.93rem;max-width:520px;margin:0 auto">Common questions from parents before enrolling.</p>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">What ages do you train?<span class="faq-ic">+</span></div>
+        <div class="faq-a">We train kids ages 4–12. Explorers is for ages 4–7, Juniors is for ages 8–12, and our Adaptive Training supports kids ages 4–12 who benefit from a smaller, more supportive environment.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">Does my child need sports experience?<span class="faq-ic">+</span></div>
+        <div class="faq-a">No experience needed. SSS is designed for beginners and active kids at all levels. We meet kids where they are and build from there.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">What happens if it rains?<span class="faq-ic">+</span></div>
+        <div class="faq-a">Cancelled rain classes do not count toward your package. We notify parents as early as possible and sessions carry over to another available class day. You never lose a session to weather.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">How long is a class?<span class="faq-ic">+</span></div>
+        <div class="faq-a">Standard group classes are 60 minutes. The session is structured: 10 min warm-up, 20 min agility &amp; movement, 20 min strength &amp; conditioning, 10 min games &amp; team challenge.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">Do you offer private training?<span class="faq-ic">+</span></div>
+        <div class="faq-a">Yes. We offer private one-on-one and small group private training. Contact us to discuss your needs and get pricing information.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">Do you offer training at different locations?<span class="faq-ic">+</span></div>
+        <div class="faq-a">Yes, requested location training may be available at parks, schools, HOA community spaces, or approved private locations depending on scheduling and approval.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">Tell me about Adaptive Training.<span class="faq-ic">+</span></div>
+        <div class="faq-a">Our Adaptive Training is designed for kids who benefit from a smaller, calmer environment with predictable structure and positive reinforcement. It can support kids with autism, ADHD, sensory challenges, developmental delays, or coordination needs. Contact us to discuss your child's specific needs.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">Is there a monthly membership?<span class="faq-ic">+</span></div>
+        <div class="faq-a">No monthly commitment. You purchase a session package (10 or 20 sessions) and use it at your own pace. First trial class is always free.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="cta-sec">
+  <div class="wrap">
+    <div class="cta-box">
+      <h2>Ready to Get <span class="gtext">Started?</span></h2>
+      <p>Book your child's free trial class today. No credit card, no commitment — just show up and see if SSS is the right fit.</p>
+      <div class="cta-btns">
+        <a href="https://calendar.app.google/QVpxJFedSCdBUUVk6" target="_blank" rel="noopener" class="btn btn-red">🎯 Book Free Trial</a>
+        <a href="https://calendar.app.google/QVpxJFedSCdBUUVk6" target="_blank" rel="noopener" class="btn btn-ghost">🎯 Book Free Trial</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div class="wrap">
+    <div class="fgr">
+      <div class="fbrand">
+        <a href="../index.html" class="logo"><div class="logo-ic"><svg viewBox="0 0 24 24" style="width:18px;height:18px;fill:#fff"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg></div><div class="logo-tx">Strong<span>Start</span><small>SPORTS</small></div></a>
+        <p>Building strong bodies, strong minds, and strong character in kids ages 4–12 through fun, structured outdoor training in Garden Grove, CA.</p>
+        <div class="socials"><a href="#" class="soc">📘</a><a href="#" class="soc">📸</a><a href="#" class="soc">🎵</a><a href="#" class="soc">▶️</a></div>
+      </div>
+      <div class="fcol"><h5>Programs</h5><ul><li><a href="programs.html">Explorers (4–7)</a></li><li><a href="programs.html">Juniors (8–12)</a></li><li><a href="programs.html">Adaptive</a></li><li><a href="programs.html">Private</a></li></ul></div>
+      <div class="fcol"><h5>Info</h5><ul><li><a href="services.html">What We Offer</a></li><li><a href="pricing.html">Pricing</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="contact.html">Contact</a></li><li><a href="waiver.html" class="waiver-link">Sign Waiver</a></li><li><a href="waiver.html">Waiver</a></li></ul></div>
+      <div class="fcol"><h5>Contact</h5><ul><li><a href="#">📍 Garden Grove Park, CA</a></li><li><a href="tel:+117145994253">📞 (714) 599-4253</a></li><li><a href="mailto:strongstartsports@gmail.com">✉️ strongstartsports@gmail.com</a></li><li><a href="#">🕐 Mon–Fri · 3–5 PM</a></li></ul></div>
+    </div>
+    <div class="fbot">
+      <p>© 2025 Strong Start Sports · Garden Grove, CA · All rights reserved.</p>
+      <div class="fleg"><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="waiver.html">Waiver</a></div>
+    </div>
+  </div>
+</footer>
+<script>
+function toggleFaq(el){el.parentElement.classList.toggle('open')}
+// Form submits natively to Netlify — no JS override needed
+</script>
+</body>
+</html>

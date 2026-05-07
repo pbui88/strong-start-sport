@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Terms &amp; Conditions | Strong Start Sports</title>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800;900&family=Inter:wght@300;400;500;600;700&family=Barlow:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+:root{
+  --navy:#0D1B2A;--navy2:#1A2E44;--slate:#4A5568;--muted:#8896A8;
+  --navy2:#1A2E44;--orange:#F5620F;--orange2:#FF7A35;--orange-lt:#FFF0E8;
+  --bg:#F8F9FB;--bg2:#FFFFFF;--card:#FFFFFF;--border:#E8ECF0;
+  --text:#0D1B2A;--body:#4A5568;
+  --yellow:#F59E0B;--purple:#7C3AED;--green:#059669;--blue:#0EA5E9;--red:#F5620F;
+  --r:12px;--R:18px;
+}
+body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--text);overflow-x:hidden;line-height:1.6}
+a{color:inherit;text-decoration:none}
+::-webkit-scrollbar{width:5px}::-webkit-scrollbar-track{background:var(--bg)}::-webkit-scrollbar-thumb{background:var(--orange);border-radius:3px}
+h1,h2,h3{font-family:'Barlow Condensed',sans-serif;font-weight:900;letter-spacing:.01em;line-height:1.1;text-transform:uppercase;padding-bottom:2px}
+h4,h5{font-family:'Inter',sans-serif;font-weight:700}
+.container{max-width:1160px;margin:0 auto;padding:0 24px}
+.eyebrow{display:block;font-family:'Inter',sans-serif;font-weight:800;font-size:.75rem;letter-spacing:.2em;text-transform:uppercase;color:var(--blue);margin-bottom:10px}
+.gtext{background:linear-gradient(120deg,var(--orange),var(--yellow));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;display:inline-block;padding:.05em .02em .15em;line-height:1.15;color:var(--orange);-webkit-box-decoration-break:clone}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 28px;border-radius:50px;font-family:'Inter',sans-serif;font-weight:800;font-size:.93rem;border:none;cursor:pointer;text-decoration:none;white-space:nowrap;transition:transform .2s cubic-bezier(.34,1.56,.64,1),box-shadow .2s}
+.btn:hover{transform:translateY(-2px) scale(1.02)}
+.btn-red{background:linear-gradient(135deg,var(--orange),var(--orange2));color:#fff;box-shadow:0 4px 18px rgba(255,75,43,.4)}
+.btn-red:hover{box-shadow:0 8px 28px rgba(255,75,43,.55)}
+.btn-ghost{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.3)}
+.btn-ghost:hover{background:rgba(255,255,255,.08);border-color:var(--body)}
+.nav{position:fixed;inset:0 0 auto;z-index:999;padding:15px 0;transition:background .3s,padding .3s}
+.nav.solid{background:rgba(18,18,31,.97);backdrop-filter:blur(16px);padding:10px 0;box-shadow:0 2px 20px rgba(0,0,0,.4)}
+.nav-inner{display:flex;align-items:center;justify-content:space-between}
+.logo{display:flex;align-items:center;gap:10px}
+.logo-icon{width:40px;height:40px;background:linear-gradient(135deg,var(--orange),var(--yellow));border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:1.3rem;flex-shrink:0}
+.logo-text{font-family:'Barlow Condensed',sans-serif;font-size:1.2rem;color:#fff;line-height:1.2}
+.logo-text span{color:var(--yellow)}
+.logo-text small{display:block;font-family:'Inter',sans-serif;font-weight:700;font-size:.48rem;letter-spacing:.16em;opacity:.6;text-transform:uppercase}
+.nav-links{list-style:none;display:flex;align-items:center;gap:4px}
+.nav-links a{font-family:'Inter',sans-serif;font-weight:700;font-size:.9rem;color:var(--body);padding:8px 14px;border-radius:50px;transition:all .2s}
+.nav-links a:hover,.nav-links a.active{color:var(--navy);background:rgba(13,27,42,.06)}
+.nav-enroll{margin-left:10px}.nav-links a.waiver-link{color:var(--orange) !important;font-weight:800 !important;border:1.5px solid rgba(245,98,15,.3);border-radius:50px;padding:6px 14px}.nav-links a.waiver-link:hover{background:rgba(245,98,15,.1) !important;border-color:var(--orange)}
+.hamburger{display:none;flex-direction:column;gap:5px;background:none;border:none;cursor:pointer;padding:8px}
+.hamburger span{display:block;width:22px;height:2px;background:var(--navy);border-radius:2px}
+.mmenu{display:none;position:fixed;inset:0;background:rgba(255,255,255,.97);backdrop-filter:blur(20px);z-index:1000;flex-direction:column;align-items:center;justify-content:center;gap:24px}
+.mmenu.open{display:flex}
+.mmenu a{font-family:'Barlow Condensed',sans-serif;font-size:2rem;color:var(--navy);transition:color .2s}
+.mmenu a:hover{color:var(--orange)}
+.mmenu-close{position:absolute;top:20px;right:20px;background:none;border:none;color:#fff;font-size:2rem;cursor:pointer}
+.page-hero{min-height:40vh;background:var(--navy);display:flex;align-items:center;padding:130px 0 72px;position:relative;overflow:hidden;text-align:center}
+.page-hero::before{content:'';position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse 75% 55% at 50% 100%,rgba(255,75,43,.1),transparent)}
+.page-hero-inner{position:relative}
+.page-hero h1{font-size:clamp(2.2rem,5vw,3.6rem);margin-bottom:12px;color:#fff}
+.page-hero p{color:rgba(255,255,255,.65);font-size:1rem;max-width:510px;margin:0 auto}
+section{padding:80px 0}
+footer{background:#0a0a17;padding:60px 0 0;border-top:1px solid rgba(255,255,255,.05)}
+.footer-grid{display:grid;grid-template-columns:1.8fr 1fr 1fr 1fr;gap:40px;margin-bottom:48px}
+.footer-brand p{color:rgba(255,255,255,.38);font-size:.82rem;margin-top:12px;max-width:260px;line-height:1.7}
+.socials{display:flex;gap:9px;margin-top:18px}
+.social-btn{width:36px;height:36px;border-radius:9px;background:rgba(255,255,255,.06);display:flex;align-items:center;justify-content:center;font-size:.9rem;transition:background .2s,transform .2s}
+.social-btn:hover{background:var(--orange);transform:translateY(-2px)}
+.fcol h5{font-family:'Inter',sans-serif;font-weight:700;font-size:.9rem;color:#fff;margin-bottom:15px}
+.fcol ul{list-style:none;display:flex;flex-direction:column;gap:8px}
+.fcol ul a{color:rgba(255,255,255,.38);font-size:.82rem;transition:color .2s}
+.fcol ul a:hover{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.05);padding:20px 0;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px}
+.footer-bottom p{font-size:.75rem;color:rgba(255,255,255,.25)}
+.footer-legal{display:flex;gap:18px}
+.footer-legal a{font-size:.75rem;color:rgba(255,255,255,.25);transition:color .2s}
+.footer-legal a:hover{color:#fff}
+@media(max-width:900px){.nav-links,.nav-enroll{display:none}.hamburger{display:flex}.footer-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:580px){.footer-grid{grid-template-columns:1fr}}
+</style>
+<style>
+.legal-wrap{max-width:800px;margin:0 auto}
+.legal-box{background:var(--card);border-radius:var(--R);padding:48px;border:1px solid var(--border)}
+.legal-date{font-size:.77rem;color:var(--muted);margin-bottom:26px;padding-bottom:26px;border-bottom:1px solid rgba(255,255,255,.08)}
+.legal-box h2{font-family:'Barlow Condensed',sans-serif;font-size:1.4rem;margin:30px 0 10px;color:var(--yellow)}
+.legal-box h2:first-of-type{margin-top:0}
+.legal-box p{color:var(--body);line-height:1.82;margin-bottom:13px;font-size:.88rem}
+.legal-box ul{list-style:disc;padding-left:20px;color:var(--body);line-height:1.8;margin-bottom:13px;font-size:.88rem}
+.legal-box li{margin-bottom:4px}
+.legal-box strong{color:var(--navy)}
+.legal-box a{color:var(--blue)}
+@media(max-width:720px){.legal-box{padding:24px 16px}}
+</style>
+</head>
+<body>
+<div class="mmenu" id="mmenu">
+  <button class="mmenu-close" onclick="document.getElementById('mmenu').classList.remove('open')">✕</button>
+  <a href="../index.html">Home</a><a href="services.html">Services</a><a href="programs.html">Programs</a><a href="contact.html">Contact</a>
+</div>
+<nav class="nav" id="nav">
+  <div class="container nav-inner">
+    <a href="../index.html" class="logo"><div class="logo-icon">⚡</div><div class="logo-text">Strong<span>Start</span><small>SPORTS</small></div></a>
+    <ul class="nav-links"><li><a href="../index.html">Home</a></li><li><a href="services.html">Services</a></li><li><a href="programs.html">Programs</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="contact.html">Contact</a></li><li><a href="waiver.html" class="waiver-link">Sign Waiver</a></li></ul>
+    <a href="https://calendar.app.google/QVpxJFedSCdBUUVk6" target="_blank" rel="noopener" class="btn btn-primary nav-enroll">Enroll Free →</a>
+    <button class="hamburger" onclick="document.getElementById('mmenu').classList.add('open')"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+<div class="page-hero">
+  <div class="container page-hero-inner">
+    <span class="eyebrow">Legal Document</span>
+    <h1>Terms &amp; <span class="gtext">Conditions</span></h1>
+    <p>Please read these terms before enrolling in any Strong Start Sports program.</p>
+  </div>
+</div>
+<section style="background:var(--bg)">
+  <div class="container">
+    <div class="legal-wrap">
+      <div class="legal-box">
+        <p class="legal-date">Effective Date: January 1, 2025 | Last Updated: January 1, 2025 | Strong Start Sports · Garden Grove, CA</p>
+        <h2>1. Acceptance of Terms</h2>
+        <p>By enrolling in any program, class, camp, or service offered by <strong>Strong Start Sports</strong> ("Company"), you ("Parent/Guardian") agree to be bound by these Terms and Conditions. If you do not agree, please do not enroll or use our services.</p>
+        <h2>2. Enrollment &amp; Registration</h2>
+        <p>Enrollment is confirmed upon receipt of a completed registration form and payment. All enrollments are subject to availability. The Company reserves the right to decline enrollment at its discretion. A completed and signed Waiver is required before participation in any program.</p>
+        <h2>3. Program Fees &amp; Payment</h2>
+        <ul>
+          <li>Monthly membership fees are due on the 1st of each month</li>
+          <li>A late payment fee of 5 may apply if payment is not received within 5 business days</li>
+          <li>We accept major credit/debit cards and ACH bank transfers</li>
+          <li>All fees are in US Dollars</li>
+          <li>Fees may be updated with 30 days written notice</li>
+        </ul>
+        <h2>4. Free Trial Policy</h2>
+        <p>New families are eligible for one (1) free 2-week trial per household. The trial applies to one child and one program. No credit card is required to start a trial. After the trial, enrollment requires a signed agreement and payment.</p>
+        <h2>5. Cancellation Policy</h2>
+        <ul>
+          <li><strong>Monthly memberships:</strong> Cancel with 30 days written notice via email to strongstartsports@gmail.com</li>
+          <li><strong>Session packages:</strong> Non-refundable once purchased; unused sessions may be transferred to a sibling within 60 days</li>
+          <li><strong>Summer camp:</strong> Full refund if cancelled 14+ days before start; 50% refund if cancelled 7–13 days before; no refund within 7 days</li>
+          <li><strong>Company cancellation:</strong> If we cancel a program, you will receive a full prorated refund</li>
+        </ul>
+        <h2>6. Absences &amp; Make-Up Classes</h2>
+        <p>We offer one (1) make-up class per month for missed sessions with 24-hour advance notice. Make-up classes must be used within 30 days. No refunds or credits are issued for unnotified absences.</p>
+        <h2>7. Sibling Discounts</h2>
+        <ul>
+          <li>2nd child from same family: 10% discount on monthly fees</li>
+          <li>3rd child and beyond: 15% discount on monthly fees</li>
+          <li>Discounts apply to the lesser-priced program(s) and cannot be combined with other promotions</li>
+        </ul>
+        <h2>8. Conduct &amp; Behavioral Standards</h2>
+        <p>Strong Start Sports has a zero-tolerance policy for bullying, harassment, and disrespectful behavior. Participants and family members are expected to:</p>
+        <ul>
+          <li>Treat coaches, staff, and peers with respect at all times</li>
+          <li>Follow all safety rules and instructions from coaches</li>
+          <li>Arrive on time and in appropriate athletic attire</li>
+          <li>Not participate while ill with a contagious condition</li>
+          <li>Refrain from recording others without consent</li>
+        </ul>
+        <p>Violation of these standards may result in suspension or permanent removal from the program without refund.</p>
+        <h2>9. Health &amp; Safety Requirements</h2>
+        <p>Participants must be in good physical health to participate. The Company reserves the right to require a physician's written clearance for children with known medical conditions. Children must not participate while running a fever or showing signs of contagious illness.</p>
+        <h2>10. Intellectual Property</h2>
+        <p>All content on the Strong Start Sports website, including programs, curricula, marketing materials, logos, and instructional content, is the intellectual property of Strong Start Sports and may not be copied, reproduced, or distributed without written permission.</p>
+        <h2>11. Limitation of Liability</h2>
+        <p>To the maximum extent permitted by applicable law, Strong Start Sports shall not be liable for indirect, incidental, special, or consequential damages arising from participation in our programs or use of our website. Our total liability shall not exceed the amount paid by you in the 30 days preceding the claim.</p>
+        <h2>12. Indemnification</h2>
+        <p>You agree to indemnify and hold harmless Strong Start Sports, its officers, employees, and agents from any claims, damages, or expenses arising from your or your child's violation of these Terms or applicable laws.</p>
+        <h2>13. Governing Law &amp; Dispute Resolution</h2>
+        <p>These Terms are governed by the laws of the State of California. Any disputes shall first be subject to good-faith mediation. If mediation fails, disputes shall be resolved through binding arbitration in Orange County, California, under JAMS rules.</p>
+        <h2>14. Changes to These Terms</h2>
+        <p>We reserve the right to modify these Terms at any time. We will provide 30 days notice of material changes via email. Continued participation after the effective date of changes constitutes acceptance.</p>
+        <h2>15. Contact</h2>
+        <p><strong>Strong Start Sports</strong><br>Garden Grove, California<br>Email: <a href="mailto:strongstartsports@gmail.com">strongstartsports@gmail.com</a><br>Phone: (714) 599-4253</p>
+      </div>
+    </div>
+  </div>
+</section>
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand"><a href="../index.html" class="logo"><div class="logo-icon">⚡</div><div class="logo-text">Strong<span>Start</span><small>SPORTS</small></div></a><p>Building confident, healthy, resilient kids through expert fitness and character development since 2016.</p></div>
+      <div class="fcol"><h5>Legal</h5><ul><li><a href="waiver.html">Waiver Policy</a></li><li><a href="privacy.html">Privacy Policy</a></li><li><a href="terms.html">Terms &amp; Conditions</a></li></ul></div>
+      <div class="fcol"><h5>Programs</h5><ul><li><a href="programs.html">All Programs</a></li><li><a href="services.html">Services</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+      <div class="fcol"><h5>Contact</h5><ul><li><a href="#">📍 Garden Grove, CA</a></li><li><a href="tel:+117145994253">📞 (714) 599-4253</a></li><li><a href="mailto:strongstartsports@gmail.com">✉️ strongstartsports@gmail.com</a></li></ul></div>
+    </div>
+    <div class="footer-bottom"><p>© 2025 Strong Start Sports · Garden Grove, CA</p><div class="footer-legal"><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="waiver.html">Waiver</a></div></div>
+  </div>
+</footer>
+<script>const nav=document.getElementById('nav');window.addEventListener('scroll',()=>nav.classList.toggle('solid',scrollY>50));</script>
+</body>
+</html>

@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Programs | Strong Start Sports — Garden Grove, CA</title>
+<meta name="description" content="Explore SSS programs: Explorers (4–7), Juniors (8–12), Adaptive Training, Private Training, Small Group Training, and Requested Location Training.">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800;900&family=Inter:wght@300;400;500;600;700&family=Barlow:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+:root{
+  --navy:#0D1B2A;--navy2:#1A2E44;--slate:#4A5568;--muted:#8896A8;
+  --navy2:#1A2E44;--orange:#F5620F;--orange2:#FF7A35;--orange-lt:#FFF0E8;
+  --bg:#F8F9FB;--bg2:#FFFFFF;--card:#FFFFFF;--border:#E8ECF0;
+  --text:#0D1B2A;--body:#4A5568;
+  --yellow:#F59E0B;--purple:#7C3AED;--green:#059669;--blue:#0EA5E9;--red:#F5620F;
+  --r:12px;--R:18px;
+}
+body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--text);overflow-x:hidden;line-height:1.6}
+a{color:inherit;text-decoration:none}
+::-webkit-scrollbar{width:5px}::-webkit-scrollbar-track{background:var(--bg)}::-webkit-scrollbar-thumb{background:var(--orange);border-radius:3px}
+h1,h2,h3{font-family:'Barlow Condensed',sans-serif;font-weight:900;letter-spacing:.01em;line-height:1.1;text-transform:uppercase;padding-bottom:2px}
+h4,h5{font-family:'Inter',sans-serif;font-weight:700}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+.eyebrow{display:block;font-family:'Inter',sans-serif;font-weight:800;font-size:.75rem;letter-spacing:.2em;text-transform:uppercase;color:var(--blue);margin-bottom:10px}
+.gtext{background:linear-gradient(120deg,var(--orange),var(--yellow));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;display:inline-block;padding:.05em .02em .15em;line-height:1.15;color:var(--orange);-webkit-box-decoration-break:clone}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 28px;border-radius:50px;font-family:'Inter',sans-serif;font-weight:800;font-size:.93rem;border:none;cursor:pointer;text-decoration:none;white-space:nowrap;transition:transform .2s cubic-bezier(.34,1.56,.64,1),box-shadow .2s}
+.btn:hover{transform:translateY(-2px) scale(1.02)}.btn:active{transform:scale(.98)}
+.btn-red{background:linear-gradient(135deg,var(--orange),var(--orange2));color:#fff;box-shadow:0 4px 18px rgba(255,75,43,.4)}
+.btn-red:hover{box-shadow:0 8px 28px rgba(255,75,43,.55)}
+.btn-ghost{background:transparent;color:var(--navy);border:2px solid var(--navy);font-weight:600}
+.btn-ghost:hover{background:rgba(13,27,42,.07);border-color:var(--navy)}.btn-primary{background:var(--orange);color:#fff;box-shadow:0 4px 16px rgba(245,98,15,.28)}.btn-primary:hover{background:var(--orange2);box-shadow:0 8px 28px rgba(245,98,15,.38)}
+.nav{position:fixed;inset:0 0 auto;z-index:999;padding:15px 0;background:rgba(255,255,255,.97);backdrop-filter:blur(16px);box-shadow:0 2px 20px rgba(0,0,0,.4)}
+.ni{display:flex;align-items:center;justify-content:space-between}
+.logo{display:flex;align-items:center;gap:10px}
+.logo-ic{width:40px;height:40px;background:linear-gradient(135deg,var(--orange),var(--yellow));border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:1.3rem;flex-shrink:0}
+.logo-tx{font-family:'Barlow Condensed',sans-serif;font-size:1.2rem;color:var(--navy);line-height:1.2}
+.logo-tx span{color:var(--orange)}
+.logo-tx small{display:block;font-family:'Inter',sans-serif;font-weight:700;font-size:.48rem;letter-spacing:.16em;opacity:.6;text-transform:uppercase}footer .logo-tx{color:#fff}
+.nav-links{list-style:none;display:flex;align-items:center;gap:4px}
+.nav-links a{font-family:'Inter',sans-serif;font-weight:700;font-size:.9rem;color:var(--body);padding:8px 14px;border-radius:50px;transition:all .2s}
+.nav-links a:hover,.nav-links a.active{color:var(--navy);background:rgba(13,27,42,.06)}
+.nav-enroll{margin-left:10px}.nav-links a.waiver-link{color:var(--orange) !important;font-weight:800 !important;border:1.5px solid rgba(245,98,15,.3);border-radius:50px;padding:6px 14px}.nav-links a.waiver-link:hover{background:rgba(245,98,15,.1) !important;border-color:var(--orange)}
+.hbg{display:none;flex-direction:column;gap:5px;background:none;border:none;cursor:pointer;padding:8px}
+.hbg span{display:block;width:22px;height:2px;background:var(--navy);border-radius:2px}
+.mmenu{display:none;position:fixed;inset:0;background:rgba(255,255,255,.97);backdrop-filter:blur(20px);z-index:1000;flex-direction:column;align-items:center;justify-content:center;gap:24px}
+.mmenu.open{display:flex}
+.mmenu a{font-family:'Barlow Condensed',sans-serif;font-size:2rem;color:var(--navy)}
+.mmenu a:hover{color:var(--orange)}
+.mm-x{position:absolute;top:20px;right:20px;background:none;border:none;color:var(--navy);font-size:2rem;cursor:pointer}
+/* HERO */
+.phero{background:var(--bg);padding:140px 0 72px;position:relative;overflow:hidden}
+.phero-glow{position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse 80% 60% at 50% 0%,rgba(255,75,43,.1),transparent 70%)}
+.phero h1{font-size:clamp(2.4rem,6vw,4rem);margin-bottom:14px}
+.phero p{font-size:1.05rem;color:var(--body);max-width:580px;line-height:1.75}
+section{padding:80px 0}
+/* PROGRAM DETAIL */
+.prog-detail{display:grid;grid-template-columns:1fr 1fr;gap:52px;align-items:start;padding:60px 0;border-bottom:1px solid var(--border)}
+.prog-detail:last-child{border-bottom:none}
+.prog-detail.rev{direction:rtl}
+.prog-detail.rev>*{direction:ltr}
+.pd-visual{background:var(--card);border-radius:var(--R);overflow:hidden;border:1px solid var(--border)}
+.pd-img{height:260px;display:flex;align-items:center;justify-content:center;font-size:6rem;position:relative}
+.pv-r{background:linear-gradient(135deg,rgba(255,75,43,.25),rgba(255,75,43,.05))}
+.pv-b{background:linear-gradient(135deg,rgba(0,180,216,.25),rgba(0,180,216,.05))}
+.pv-v{background:linear-gradient(135deg,rgba(123,47,190,.25),rgba(123,47,190,.05))}
+.pv-g{background:linear-gradient(135deg,rgba(6,214,160,.25),rgba(6,214,160,.05))}
+.pd-age{position:absolute;top:16px;left:16px;padding:6px 14px;border-radius:50px;font-family:'Inter',sans-serif;font-weight:800;font-size:.78rem;color:#fff}
+.ag-r{background:rgba(255,75,43,.75)}.ag-b{background:rgba(0,180,216,.75)}.ag-v{background:rgba(123,47,190,.75)}.ag-g{background:rgba(6,214,160,.75);color:#111}
+.pd-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--border)}
+.pd-stat{background:var(--card);padding:16px;text-align:center}
+.pds-val{font-family:'Barlow Condensed',sans-serif;font-size:1.3rem;color:var(--navy)}
+.pds-lbl{font-size:.72rem;color:var(--muted);text-transform:uppercase;letter-spacing:.06em;margin-top:2px}
+.pd-label{font-family:'Inter',sans-serif;font-weight:800;font-size:.75rem;letter-spacing:.18em;text-transform:uppercase;margin-bottom:10px}
+.pd-content h2{font-size:clamp(1.8rem,3.5vw,2.5rem);margin-bottom:10px}
+.pd-desc{color:var(--body);font-size:.95rem;line-height:1.8;margin-bottom:28px}
+.pd-feats{list-style:none;display:flex;flex-direction:column;gap:10px;margin-bottom:28px}
+.pd-feats li{display:flex;align-items:center;gap:10px;font-size:.92rem;color:var(--body);font-family:'Inter',sans-serif;font-weight:600}
+.pd-feats li::before{content:'✓';color:var(--green);font-weight:900;font-size:1rem}
+/* PRIVATE CARDS */
+.pgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:24px;margin-top:40px}
+.pcard{background:var(--card);border-radius:var(--R);padding:32px;border:1px solid var(--border);transition:transform .3s}
+.pcard:hover{transform:translateY(-6px)}
+.pc-ic{font-size:2.8rem;margin-bottom:14px}
+.pc-nm{font-family:'Barlow Condensed',sans-serif;font-size:1.5rem;margin-bottom:8px}
+.pc-ds{font-size:.9rem;color:var(--body);line-height:1.7;margin-bottom:20px}
+.pc-fts{list-style:none;display:flex;flex-direction:column;gap:8px;margin-bottom:24px}
+.pc-fts li{display:flex;align-items:center;gap:8px;font-size:.86rem;color:var(--body);font-family:'Inter',sans-serif;font-weight:600}
+.pc-fts li::before{content:'✓';color:var(--green);font-weight:900}
+/* LEVEL TABLE */
+.lvl-tbl{width:100%;border-collapse:collapse;margin-top:40px;border-radius:var(--r);overflow:hidden}
+.lvl-tbl th{font-family:'Inter',sans-serif;font-weight:800;font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);padding:12px 18px;text-align:left;background:var(--bg);border-bottom:1px solid var(--border)}
+.lvl-tbl td{padding:16px 18px;font-size:.9rem;border-bottom:1px solid var(--border);background:var(--card)}
+.lvl-tbl tr:last-child td{border-bottom:none}
+/* CTA */
+.cta-sec{padding:72px 0}
+.cta-box{background:linear-gradient(135deg,rgba(255,75,43,.18),rgba(255,75,43,.04));border:1px solid rgba(255,75,43,.25);border-radius:var(--R);padding:60px 40px;text-align:center}
+.cta-box h2{font-size:clamp(2rem,5vw,3.2rem);margin-bottom:14px}
+.cta-box p{color:var(--body);max-width:480px;margin:0 auto 32px}
+.cta-btns{display:flex;justify-content:center;gap:14px;flex-wrap:wrap}
+footer{background:var(--navy);padding:60px 0 32px;border-top:1px solid rgba(255,255,255,.06)}
+.fgr{display:grid;grid-template-columns:1.8fr 1fr 1fr 1.2fr;gap:40px;margin-bottom:48px}
+.fbrand p{font-size:.86rem;color:rgba(255,255,255,.55);line-height:1.7;margin:16px 0 20px}
+.socials{display:flex;gap:10px}
+.soc{width:36px;height:36px;background:rgba(255,255,255,.07);border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:1rem;transition:background .2s}
+.soc:hover{background:rgba(255,75,43,.3)}
+.fcol h5{font-family:'Barlow Condensed',sans-serif;font-size:1rem;margin-bottom:14px;color:#fff}
+.fcol ul{list-style:none;display:flex;flex-direction:column;gap:8px}
+.fcol ul li a{font-size:.84rem;color:rgba(255,255,255,.55);transition:color .2s}
+.fcol ul li a:hover{color:var(--orange)}
+.fbot{display:flex;align-items:center;justify-content:space-between;padding-top:24px;border-top:1px solid rgba(255,255,255,.08);font-size:.78rem;color:rgba(255,255,255,.35)}
+.fleg{display:flex;gap:20px}
+.fleg a{color:rgba(255,255,255,.45)}.fleg a:hover{color:#fff}
+@media(max-width:900px){.prog-detail{grid-template-columns:1fr;gap:28px}.prog-detail.rev{direction:ltr}.fgr{grid-template-columns:1fr 1fr;gap:28px}}
+@media(max-width:640px){.nav-links,.nav-enroll{display:none}.hbg{display:flex}.fgr{grid-template-columns:1fr}.fbot{flex-direction:column;gap:12px;text-align:center}.cta-box{padding:36px 20px}}
+</style>
+</head>
+<body>
+<nav class="nav">
+  <div class="wrap">
+    <div class="ni">
+      <a href="../index.html" class="logo"><div class="logo-ic"><svg viewBox="0 0 24 24" style="width:18px;height:18px;fill:#fff"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg></div><div class="logo-tx">Strong<span>Start</span><small>SPORTS</small></div></a>
+      <ul class="nav-links">
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="programs.html"  class="active">Programs</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="pricing.html">Pricing</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="waiver.html" class="waiver-link">Sign Waiver</a></li>
+      </ul>
+      <a href="https://calendar.app.google/QVpxJFedSCdBUUVk6" target="_blank" rel="noopener" class="btn btn-primary nav-enroll">Free Trial</a>
+      <button class="hbg" onclick="document.getElementById('mm').classList.add('open')"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</nav>
+<div class="mmenu" id="mm">
+  <button class="mm-x" onclick="document.getElementById('mm').classList.remove('open')">✕</button>
+  <a href="../index.html">Home</a><a href="programs.html">Programs</a><a href="services.html">Services</a><a href="pricing.html">Pricing</a><a href="gallery.html">Gallery</a><a href="contact.html">Contact</a><a href="waiver.html" style="color:var(--orange)">Sign Waiver</a>
+</div>
+
+<div class="phero">
+  <div class="phero-glow"></div>
+  <div class="wrap">
+    <span class="eyebrow">All Programs</span>
+    <h1>Training Built for <span class="gtext">Every Kid</span></h1>
+    <p>Age-appropriate group classes, adaptive training, private coaching, and custom-location options — all built around the SSS method of developing strong bodies, minds, and character.</p>
+    <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:28px">
+      <a href="https://calendar.app.google/QVpxJFedSCdBUUVk6" target="_blank" rel="noopener" class="btn btn-red">🎯 Book Free Trial</a>
+      <a href="contact.html" class="btn btn-ghost">Ask a Question</a>
+    </div>
+  </div>
+</div>
+
+<!-- EXPLORERS -->
+<section>
+  <div class="wrap">
+    <div class="prog-detail">
+      <div class="pd-visual">
+        <div class="pd-img pv-r">🌟<span class="pd-age ag-r">Ages 4–7</span></div>
+        <div class="pd-stats">
+          <div class="pd-stat"><div class="pds-val">60</div><div class="pds-lbl">Minutes</div></div>
+          <div class="pd-stat"><div class="pds-val">Small</div><div class="pds-lbl">Class Size</div></div>
+          <div class="pd-stat"><div class="pds-val">$250</div><div class="pds-lbl">10 Sessions</div></div>
+        </div>
+      </div>
+      <div class="pd-content">
+        <div class="pd-label" style="color:var(--orange)">Group Training · Ages 4–7</div>
+        <h2>Strong Start <span class="gtext">Explorers</span></h2>
+        <p class="pd-desc">Movement fundamentals and fun. Explorers build coordination, balance, agility, body awareness, and confidence through playful structured training. No sports experience needed — designed for beginners and active kids of all levels.</p>
+        <ul class="pd-feats">
+          <li>Agility ladder basics</li><li>Cone obstacle courses</li><li>Balance and coordination drills</li>
+          <li>Jumping and landing practice</li><li>Running games and relay races</li>
+          <li>Bodyweight basics</li><li>Teamwork challenges</li>
+        </ul>
+        <div style="display:flex;gap:12px;flex-wrap:wrap">
+          <a href="https://calendar.app.google/QVpxJFedSCdBUUVk6" target="_blank" rel="noopener" class="btn btn-red">🎯 Book Free Trial</a>
+          <a href="pricing.html" class="btn btn-ghost">View Pricing</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- JUNIORS -->
+<section style="background:var(--bg)">
+  <div class="wrap">
+    <div class="prog-detail rev">
+      <div class="pd-visual">
+        <div class="pd-img pv-b">⚡<span class="pd-age ag-b">Ages 8–12</span></div>
+        <div class="pd-stats">
+          <div class="pd-stat"><div class="pds-val">60</div><div class="pds-lbl">Minutes</div></div>
+          <div class="pd-stat"><div class="pds-val">Small</div><div class="pds-lbl">Class Size</div></div>
+          <div class="pd-stat"><div class="pds-val">$250</div><div class="pds-lbl">10 Sessions</div></div>
+        </div>
+      </div>
+      <div class="pd-content">
+        <div class="pd-label" style="color:var(--blue)">Group Training · Ages 8–12</div>
+        <h2>Strong Start <span class="gtext">Juniors</span></h2>
+        <p class="pd-desc">Speed, agility, strength, and athletic development. Juniors begin learning stronger movement patterns used across many sports. Coach-led, competitive, and high-energy — designed to challenge and develop each athlete progressively.</p>
+        <ul class="pd-feats">
+          <li>Sprint drills</li><li>Agility ladder progressions</li><li>Cone reaction drills</li>
+          <li>Jumping mechanics</li><li>Bodyweight strength circuits</li>
+          <li>Conditioning games</li><li>Team competitions</li>
+        </ul>
+        <div style="display:flex;gap:12px;flex-wrap:wrap">
+          <a href="https://calendar.app.google/QVpxJFedSCdBUUVk6" target="_blank" rel="noopener" class="btn btn-red">🎯 Book Free Trial</a>
+          <a href="pricing.html" class="btn btn-ghost">View Pricing</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ADAPTIVE -->
+<section>
+  <div class="wrap">
+    <div class="prog-detail">
+      <div class="pd-visual">
+        <div class="pd-img pv-v">💜<span class="pd-age ag-v">Ages 4–12</span></div>
+        <div class="pd-stats">
+          <div class="pd-stat"><div class="pds-val">60</div><div class="pds-lbl">Minutes</div></div>
+          <div class="pd-stat"><div class="pds-val">Smaller</div><div class="pds-lbl">Groups</div></div>
+          <div class="pd-stat"><div class="pds-val">Custom</div><div class="pds-lbl">Pricing</div></div>
+        </div>
+      </div>
+      <div class="pd-content">
+        <div class="pd-label" style="color:var(--purple)">Inclusive Training · Ages 4–12</div>
+        <h2>Strong Start <span style="color:#c084fc">Adaptive</span></h2>
+        <p class="pd-desc">Inclusive fitness and motor-skill development for kids who benefit from a more supportive, structured environment. This program can support kids with autism, ADHD, sensory challenges, developmental delays, or coordination needs.</p>
+        <ul class="pd-feats">
+          <li>Smaller, calmer training environment</li>
+          <li>Predictable class flow and positive reinforcement</li>
+          <li>Balance and coordination work</li>
+          <li>Strength and stability movements</li>
+          <li>Sensory-friendly movement games</li>
+          <li>Obstacle courses and reaction exercises</li>
+          <li>Private or small-group adaptive options</li>
+        </ul>
+        <div style="background:linear-gradient(135deg,rgba(123,47,190,.15),rgba(123,47,190,.04));border:1px solid rgba(123,47,190,.3);border-radius:var(--r);padding:24px;margin-bottom:24px">
+          <h4 style="font-family:'Barlow Condensed',sans-serif;font-size:1.2rem;color:#c084fc;margin-bottom:8px">💜 Every Child Deserves a Strong Start</h4>
+          <p style="font-size:.88rem;color:var(--body);line-height:1.75">Strong Start Sports believes every child deserves to thrive in movement. We work closely with families to understand each child's needs before the first session and create a welcoming, encouraging environment every time.</p>
+        </div>
+        <a href="contact.html" class="btn btn-red">Contact Us to Enroll</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRIVATE OPTIONS -->
+<section style="background:var(--bg)">
+  <div class="wrap">
+    <span class="eyebrow">Additional Training Options</span>
+    <h2 style="font-family:'Barlow Condensed',sans-serif;font-size:clamp(1.9rem,4vw,2.9rem);margin-bottom:12px">Private, Small Group <span class="gtext">&amp; Custom Location</span></h2>
+    <p style="color:var(--body);font-size:.93rem;max-width:560px;margin-bottom:0">Beyond our group classes, SSS offers fully personalized training to meet your family's needs wherever you are.</p>
+    <div class="pgrid">
+      <div class="pcard">
+        <div class="pc-ic">🏅</div>
+        <div class="pc-nm">Private One-on-One Training</div>
+        <div class="pc-ds">Personalized coaching built around your child's individual goals, sport, or development needs. The fastest path to improvement with focused, tailored sessions.</div>
+        <ul class="pc-fts">
+          <li>Tailored training plan for the individual</li><li>Faster skill progression</li><li>Flexible scheduling</li>
+          <li>Goal-specific programming</li><li>Individual athlete assessment</li><li>All ages welcome</li>
+        </ul>
+        <a href="contact.html" class="btn btn-red" style="width:100%;justify-content:center">Inquire for Pricing</a>
+      </div>
+      <div class="pcard">
+        <div class="pc-ic">👥</div>
+        <div class="pc-nm">Small Group Private Training</div>
+        <div class="pc-ds">Bring your crew. Perfect for siblings, friend groups, homeschool groups, or mini teams wanting structured training together at a shared cost.</div>
+        <ul class="pc-fts">
+          <li>Siblings or friend groups</li><li>Homeschool PE groups</li><li>Mini team conditioning</li>
+          <li>Shared session cost</li><li>Custom session goals</li><li>Flexible scheduling</li>
+        </ul>
+        <a href="contact.html" class="btn btn-red" style="width:100%;justify-content:center">Inquire for Pricing</a>
+      </div>
+      <div class="pcard">
+        <div class="pc-ic">📍</div>
+        <div class="pc-nm">Requested Location Training</div>
+        <div class="pc-ds">We come to you. Training can be arranged at parks, schools, HOA community spaces, or approved private locations — subject to scheduling and approval.</div>
+        <ul class="pc-fts">
+          <li>Your local park or school</li><li>HOA &amp; community spaces</li>
+          <li>Approved private locations</li><li>Any group or private format</li>
+          <li>Scheduling by arrangement</li><li>Subject to location approval</li>
+        </ul>
+        <a href="contact.html" class="btn btn-red" style="width:100%;justify-content:center">Request a Location</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROGRESSION -->
+<section>
+  <div class="wrap">
+    <div style="text-align:center;margin-bottom:40px">
+      <span class="eyebrow">Skill Progression System</span>
+      <h2 style="font-family:'Barlow Condensed',sans-serif;font-size:clamp(1.9rem,4vw,2.9rem);margin-bottom:12px">Kids Level Up as They <span class="gtext">Grow</span></h2>
+      <p style="color:var(--body);font-size:.93rem;max-width:560px;margin:0 auto">Our level-up system helps kids and parents track real growth in skill, confidence, and character. Kids earn recognition and responsibility as they advance through each stage.</p>
+    </div>
+    <table class="lvl-tbl">
+      <thead><tr><th>Level</th><th>Name</th><th>Focus &amp; Purpose</th></tr></thead>
+      <tbody>
+        <tr><td style="font-size:1.5rem">🌱</td><td><strong style="font-family:'Barlow Condensed',sans-serif;font-size:1.1rem;color:var(--green)">Explorer</strong></td><td>Learns movement basics and class routine. Focuses on having fun and building confidence in the training environment.</td></tr>
+        <tr><td style="font-size:1.5rem">🔨</td><td><strong style="font-family:'Barlow Condensed',sans-serif;font-size:1.1rem;color:var(--blue)">Builder</strong></td><td>Shows stronger coordination, improved effort, and active listening. Begins leading by example during class.</td></tr>
+        <tr><td style="font-size:1.5rem">🏅</td><td><strong style="font-family:'Barlow Condensed',sans-serif;font-size:1.1rem;color:var(--yellow)">Athlete</strong></td><td>Demonstrates stronger skill execution and solid teamwork. Consistent performance across drills and challenges.</td></tr>
+        <tr><td style="font-size:1.5rem">🌟</td><td><strong style="font-family:'Barlow Condensed',sans-serif;font-size:1.1rem;color:var(--orange)">Leader</strong></td><td>Models confidence, encouragement, and responsibility. Lifts up teammates and sets the tone for the entire class.</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<div class="cta-sec">
+  <div class="wrap">
+    <div class="cta-box">
+      <h2>Not Sure Which Program Fits? <span class="gtext">Let's Talk.</span></h2>
+      <p>We'll help you find the right program for your child's age, goals, and needs. Start with a free trial class.</p>
+      <div class="cta-btns">
+        <a href="https://calendar.app.google/QVpxJFedSCdBUUVk6" target="_blank" rel="noopener" class="btn btn-red">🎯 Book Free Trial</a>
+        <a href="contact.html" class="btn btn-ghost">Contact Us</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div class="wrap">
+    <div class="fgr">
+      <div class="fbrand">
+        <a href="../index.html" class="logo"><div class="logo-ic"><svg viewBox="0 0 24 24" style="width:18px;height:18px;fill:#fff"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg></div><div class="logo-tx">Strong<span>Start</span><small>SPORTS</small></div></a>
+        <p>Building strong bodies, strong minds, and strong character in kids ages 4–12 through fun, structured outdoor training in Garden Grove, CA.</p>
+        <div class="socials"><a href="#" class="soc">📘</a><a href="#" class="soc">📸</a><a href="#" class="soc">🎵</a><a href="#" class="soc">▶️</a></div>
+      </div>
+      <div class="fcol"><h5>Programs</h5><ul><li><a href="programs.html">Explorers (4–7)</a></li><li><a href="programs.html">Juniors (8–12)</a></li><li><a href="programs.html">Adaptive</a></li><li><a href="programs.html">Private</a></li><li><a href="programs.html">Small Group</a></li></ul></div>
+      <div class="fcol"><h5>Info</h5><ul><li><a href="services.html">What We Offer</a></li><li><a href="pricing.html">Pricing</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="contact.html">Contact</a></li><li><a href="waiver.html" class="waiver-link">Sign Waiver</a></li><li><a href="waiver.html">Waiver</a></li></ul></div>
+      <div class="fcol"><h5>Contact</h5><ul><li><a href="#">📍 Garden Grove Park, CA</a></li><li><a href="tel:+117145994253">📞 (714) 599-4253</a></li><li><a href="mailto:strongstartsports@gmail.com">✉️ strongstartsports@gmail.com</a></li><li><a href="#">🕐 Mon–Fri · 3–5 PM</a></li></ul></div>
+    </div>
+    <div class="fbot">
+      <p>© 2025 Strong Start Sports · Garden Grove, CA · All rights reserved.</p>
+      <div class="fleg"><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="waiver.html">Waiver</a></div>
+    </div>
+  </div>
+</footer>
+<script>
+const obs=new IntersectionObserver(entries=>{entries.forEach(e=>{if(e.isIntersecting){e.target.style.opacity='1';e.target.style.transform='translateY(0)'}})},{threshold:.07});
+document.querySelectorAll('.prog-detail,.pcard').forEach(el=>{el.style.opacity='0';el.style.transform='translateY(20px)';el.style.transition='opacity .6s ease,transform .6s ease';obs.observe(el)});
+</script>
+</body>
+</html>

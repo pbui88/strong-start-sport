@@ -1,0 +1,35 @@
+# Netlify Configuration for Strong Start Sports
+
+[build]
+  publish = "."
+
+# ============================================================
+# SPAM PROTECTION SETUP — hCaptcha
+# ============================================================
+# IMPORTANT: After deploying, complete these 3 steps:
+#
+# STEP 1 — Get your free hCaptcha keys:
+#   Go to https://www.hcaptcha.com and create a free account
+#   Register your site domain (e.g. strongstartsports.com)
+#   Copy your SITE KEY and SECRET KEY
+#
+# STEP 2 — Add your Site Key to the HTML:
+#   In index.html and pages/contact.html, find:
+#     data-sitekey="10000000-ffff-ffff-ffff-000000000001"
+#   Replace with your real Site Key from hCaptcha dashboard
+#
+# STEP 3 — Add Secret Key to Netlify:
+#   Go to Netlify Dashboard → Site settings → Forms
+#   Under "Spam filters", enable hCaptcha
+#   Paste your hCaptcha Secret Key
+#
+# STEP 4 — Enable Email Notifications:
+#   Netlify Dashboard → Forms → free-trial-enrollment → Notifications
+#   Add email: strongstartsports@gmail.com
+#   Do the same for: contact-inquiry
+# ============================================================
+
+[[redirects]]
+  from = "/pages/thank-you.html"
+  to = "/pages/thank-you.html"
+  status = 200

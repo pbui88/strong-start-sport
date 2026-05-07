@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>You're In! | Strong Start Sports</title>
+<meta name="robots" content="noindex">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800;900&family=Inter:wght@300;400;500;600;700&family=Barlow:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --navy:#0D1B2A;--navy2:#1A2E44;--slate:#4A5568;--muted:#8896A8;
+  --navy2:#1A2E44;--orange:#F5620F;--orange2:#FF7A35;--orange-lt:#FFF0E8;
+  --bg:#F8F9FB;--bg2:#FFFFFF;--card:#FFFFFF;--border:#E8ECF0;
+  --text:#0D1B2A;--body:#4A5568;
+  --yellow:#F59E0B;--purple:#7C3AED;--green:#059669;--blue:#0EA5E9;--red:#F5620F;
+  --r:12px;--R:18px;
+}
+body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--text);overflow-x:hidden;line-height:1.6}
+h1,h2,h3{font-family:'Barlow Condensed',sans-serif;font-weight:900;letter-spacing:.01em;line-height:1.1;text-transform:uppercase;padding-bottom:2px}
+h4{font-family:'Inter',sans-serif;font-weight:700}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none}
+.logo-icon{width:40px;height:40px;background:linear-gradient(135deg,var(--orange),var(--yellow));border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:1.3rem}
+.logo-text{font-family:'Barlow Condensed',sans-serif;font-size:1.2rem;color:#fff;line-height:1.2}
+.logo-text span{color:var(--yellow)}
+.logo-text small{display:block;font-family:'Inter',sans-serif;font-weight:700;font-size:.48rem;letter-spacing:.16em;opacity:.6;text-transform:uppercase}
+.topbar{background:rgba(18,18,31,.97);backdrop-filter:blur(16px);padding:14px 0;border-bottom:1px solid rgba(255,255,255,.06)}
+.topbar-inner{max-width:1160px;margin:0 auto;padding:0 24px;display:flex;align-items:center;justify-content:space-between}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:10px 22px;border-radius:50px;font-family:'Inter',sans-serif;font-weight:800;font-size:.88rem;border:none;cursor:pointer;text-decoration:none;transition:transform .2s cubic-bezier(.34,1.56,.64,1)}
+.btn:hover{transform:translateY(-2px) scale(1.02)}
+.btn-ghost{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.3)}
+
+.btn-primary{background:var(--orange);color:#fff;box-shadow:0 4px 16px rgba(245,98,15,.28)}
+.btn-primary:hover{background:var(--orange2);box-shadow:0 8px 28px rgba(245,98,15,.38)}
+.btn-navy{background:var(--navy);color:#fff;box-shadow:0 4px 16px rgba(13,27,42,.18)}
+.btn-navy:hover{background:var(--navy2)}
+.btn-red{background:linear-gradient(135deg,var(--orange),var(--orange2));color:#fff;box-shadow:0 4px 18px rgba(255,75,43,.4)}
+@keyframes fadeUp{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:translateY(0)}}
+@keyframes popIn{0%{transform:scale(0)}60%{transform:scale(1.12)}100%{transform:scale(1)}}
+.ty-page{min-height:calc(100vh - 70px);display:flex;align-items:center;justify-content:center;padding:60px 24px;position:relative;overflow:hidden}
+.ty-page::before{content:'';position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse 65% 65% at 50% 50%,rgba(6,214,160,.08),transparent)}
+.ty-card{background:var(--card);border-radius:var(--R);padding:60px 48px;text-align:center;border:1px solid var(--border);max-width:560px;width:100%;animation:fadeUp .65s ease both;position:relative}
+.ty-icon{width:92px;height:92px;background:linear-gradient(135deg,var(--green),#0dcf9f);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:2.6rem;margin:0 auto 26px;box-shadow:0 0 0 16px rgba(6,214,160,.1);animation:popIn .6s cubic-bezier(.34,1.56,.64,1) .3s both}
+.ty-card h1{font-size:2.7rem;margin-bottom:12px}
+.ty-desc{color:var(--body);line-height:1.7;margin-bottom:26px;font-size:.92rem}
+.steps{text-align:left;background:var(--bg);border-radius:var(--r);padding:20px;border:1px solid var(--border);margin-bottom:24px}
+.steps h4{margin-bottom:14px}
+.step{display:flex;align-items:flex-start;gap:12px;padding:11px 0;border-bottom:1px solid rgba(255,255,255,.06)}
+.step:last-child{border-bottom:none;padding-bottom:0}
+.step:first-of-type{padding-top:0}
+.step-num{width:28px;height:28px;border-radius:50%;background:var(--orange);color:var(--navy);font-family:'Barlow Condensed',sans-serif;font-size:.9rem;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:1px}
+.step-body strong{color:var(--navy);display:block;font-family:'Inter',sans-serif;font-weight:700;font-size:.88rem;margin-bottom:3px}
+.step-body{font-size:.83rem;color:var(--body);line-height:1.55}
+.ty-alert{background:rgba(6,214,160,.09);border:1.5px solid rgba(6,214,160,.22);border-radius:var(--r);padding:16px;text-align:left;margin-bottom:24px}
+.ty-alert-title{font-family:'Inter',sans-serif;font-weight:700;color:var(--green);margin-bottom:5px;font-size:.88rem}
+.ty-alert p{font-size:.82rem;color:var(--body)}
+.ty-alert a{color:var(--orange)}
+.ty-btns{display:flex;gap:11px;justify-content:center;flex-wrap:wrap}
+.ty-social{margin-top:22px;font-size:.76rem;color:var(--muted)}
+.ty-social a{color:var(--blue);margin:0 3px}
+</style>
+</head>
+<body>
+<div class="topbar">
+  <div class="topbar-inner">
+    <a href="../index.html" class="logo"><div class="logo-icon">⚡</div><div class="logo-text">Strong<span>Start</span><small>SPORTS</small></div></a>
+    <a href="../index.html" class="btn btn-ghost">← Back to Home</a>
+  </div>
+</div>
+<div class="ty-page">
+  <div class="ty-card">
+    <div class="ty-icon">🎉</div>
+    <h1>You're All Set!</h1>
+    <p class="ty-desc">Thank you for taking the first step in your child's Strong Start journey! Our team has received your request and is excited to welcome you to the family.</p>
+    <div class="steps">
+      <h4>What Happens Next</h4>
+      <div class="step"><div class="step-num">1</div><div class="step-body"><strong>Check Your Email</strong>A confirmation email is on its way with your enrollment details and free trial info.</div></div>
+      <div class="step"><div class="step-num">2</div><div class="step-body"><strong>We'll Call Within 24 Hours</strong>A friendly coach will reach out to schedule your child's first free trial session.</div></div>
+      <div class="step"><div class="step-num">3</div><div class="step-body"><strong>Complete the Waiver</strong>Before the first session, please complete our <a href="waiver.html" style="color:var(--blue)">online waiver form</a> — it only takes 2 minutes.</div></div>
+      <div class="step"><div class="step-num">4</div><div class="step-body"><strong>Show Up &amp; Have Fun!</strong>Wear comfortable athletic clothes and bring water. Arrive 10 minutes early for a facility tour!</div></div>
+    </div>
+    <div class="ty-alert">
+      <div class="ty-alert-title">📱 Text Us Anytime</div>
+      <p>Questions before your first session? Text us at <a href="sms:+117145994253">(714) 599-4253</a> or email <a href="mailto:strongstartsports@gmail.com">strongstartsports@gmail.com</a></p>
+    </div>
+    <div class="ty-btns">
+      <a href="../index.html" class="btn btn-red">← Back to Home</a>
+      <a href="waiver.html" class="btn btn-navy">Complete Waiver →</a>
+    </div>
+    <div class="ty-social">Follow us for tips &amp; updates!<br><a href="#">Facebook</a> · <a href="#">Instagram</a> · <a href="#">TikTok</a></div>
+  </div>
+</div>
+</body>
+</html>
